@@ -1,0 +1,5 @@
+Engine,Min_RAM_GB,License,Offline
+Ollama,8,MIT,Yes
+llama.cpp,4,MIT,Yes
+Faster-Whisper,4,MIT,Yes
+Piper-TTS,2,MIT,Yes
